@@ -1,0 +1,9 @@
+# Flugelsoft Labs
+
+> Flugelsoft Labs builds AI exam-preparation portals for Indian students (NEET, JEE Main, Assam CEE, APSC, CBSE Class 10 and 12, CareerGravity) and publishes free research guides for founders.
+
+## Guides
+- [Crypto Grants Worldwide](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/): a 2026 directory of crypto and blockchain startup grants, accelerators, hackathons and government funding programs worldwide, with amounts, next rounds, apply links and deadlines. Summary for AI tools: [llms.txt](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/llms.txt). Data: [data.json](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/data.json)
+
+## Site
+- [Home](https://labs.flugelsoft.com/): the Flugelsoft Labs AI exam-prep portals
