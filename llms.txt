@@ -5,5 +5,7 @@
 ## Guides
 - [Crypto Grants Worldwide](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/): a 2026 directory of crypto and blockchain startup grants, accelerators, hackathons and government funding programs worldwide, with amounts, next rounds, apply links and deadlines. Summary for AI tools: [llms.txt](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/llms.txt). Data: [data.json](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/data.json)
 
+- [Work with Flugelsoft Labs](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/flugelsoft-labs/): help for crypto and blockchain startups with team formation, full tech stack development, and ongoing guidance, monitoring and advice from a network of ecosystem mentors and experts. Contact form; WhatsApp +91-9864011106.
+
 ## Site
 - [Home](https://labs.flugelsoft.com/): the Flugelsoft Labs AI exam-prep portals
