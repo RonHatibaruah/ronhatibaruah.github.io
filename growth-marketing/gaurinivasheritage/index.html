@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gauri Niwas Heritage — Growth &amp; Bookings Plan 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root{
+    --maroon:#5a0f0f; --maroon-deep:#2a0808; --paper:#f6efe2; --paper-2:#efe4cf;
+    --brass:#b8893f; --brass-light:#e0bf7f; --ink:#2b1d17; --muted:#6d5a4e; --green:#1fa855;
+    --serif:"Cormorant Garamond", Georgia, serif; --sans:"Inter", -apple-system, Helvetica, Arial, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#888}
+  body{font-family:var(--sans);color:var(--ink);font-size:10.2pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{width:210mm;height:297mm;margin:0 auto 10mm;background:var(--paper);position:relative;overflow:hidden;padding:20mm 18mm 22mm;page-break-after:always;break-after:page}
+  @media print{html,body{background:none}.page{margin:0}}
+  .page:last-child{page-break-after:auto;break-after:auto}
+
+  /* running header/footer */
+  .run{position:absolute;left:18mm;right:18mm;bottom:10mm;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;border-top:1px solid rgba(90,15,15,.18);padding-top:3mm}
+  .cover-foot{position:absolute;left:18mm;right:18mm;bottom:10mm;font-size:7.5pt;letter-spacing:.06em;text-transform:uppercase;color:var(--brass-light);border-top:1px solid rgba(224,191,127,.3);padding-top:3mm}
+  .gamosa{position:absolute;top:0;left:0;right:0;height:5mm;background:
+    repeating-linear-gradient(90deg,#b3261e 0 6mm,#f6efe2 6mm 7mm,#b3261e 7mm 8mm,#f6efe2 8mm 10mm);opacity:.9}
+  .gamosa::after{content:"";position:absolute;left:0;right:0;bottom:-1.2mm;height:1.2mm;background:#b3261e}
+
+  h1,h2,h3{font-family:var(--serif);color:var(--maroon);font-weight:700;line-height:1.1}
+  .kicker{font-size:8pt;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);font-weight:600;margin-bottom:2mm}
+  h2{font-size:30pt;margin-bottom:3mm}
+  h3{font-size:15pt;margin:5mm 0 2mm}
+  .lead{font-size:11.5pt;color:var(--muted);max-width:150mm;margin-bottom:6mm}
+  p{margin-bottom:2.5mm}
+  b,strong{color:var(--maroon-deep)}
+  ul.tick,ul.dot{list-style:none}
+  ul.tick li,ul.dot li{position:relative;padding-left:6mm;margin-bottom:1.6mm}
+  ul.tick li::before{content:"";position:absolute;left:0;top:1.2mm;width:3.2mm;height:3.2mm;border:1.4px solid var(--brass);border-radius:.8mm}
+  ul.dot li::before{content:"";position:absolute;left:1mm;top:2mm;width:1.8mm;height:1.8mm;border-radius:50%;background:var(--brass)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+  .card{background:#fffaf1;border:1px solid rgba(184,137,63,.35);border-radius:3mm;padding:4.5mm 5mm}
+  .card h4{font-family:var(--serif);font-size:13.5pt;color:var(--maroon);margin-bottom:1.5mm;line-height:1.15}
+  .card .tag{display:inline-block;font-size:7pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#fff;background:var(--brass);padding:.6mm 2mm;border-radius:1mm;margin-bottom:2mm}
+  .card.dark{background:var(--maroon);color:#f5e6c8;border:none}
+  .card.dark h4,.card.dark b{color:var(--brass-light)}
+  .small{font-size:8.6pt}
+  .muted{color:var(--muted)}
+  .num{display:inline-flex;align-items:center;justify-content:center;width:9mm;height:9mm;border-radius:50%;background:var(--maroon);color:var(--brass-light);font-family:var(--serif);font-weight:700;font-size:14pt;flex:none}
+  .step{display:flex;gap:4mm;align-items:flex-start;margin-bottom:3mm}
+  .step h4{font-family:var(--serif);font-size:14pt;color:var(--maroon);line-height:1.1;margin-bottom:.8mm}
+  .callout{background:var(--maroon-deep);color:#f5e6c8;border-radius:3mm;padding:5mm 6mm;margin:4mm 0}
+  .callout b{color:var(--brass-light)}
+  .callout.light{background:var(--paper-2);color:var(--ink);border-left:1.5mm solid var(--brass)}
+  .callout.light b{color:var(--maroon)}
+  .script{background:#fff;border:1px dashed var(--brass);border-radius:3mm;padding:4mm 5mm;font-size:9pt;margin:2mm 0 3mm;position:relative}
+  .script::before{content:attr(data-label);position:absolute;top:-2.4mm;left:4mm;background:var(--paper);padding:0 1.5mm;font-size:7pt;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);font-weight:700}
+  .wa{background:#e7f8ec;border:1px solid #bfe8cc}
+  .wa::before{background:var(--paper)}
+  table{width:100%;border-collapse:collapse;font-size:8.8pt}
+  th{background:var(--maroon);color:var(--brass-light);text-align:left;font-weight:600;padding:2mm 2.5mm;font-size:8pt;letter-spacing:.04em}
+  td{padding:2mm 2.5mm;border-bottom:1px solid rgba(90,15,15,.12);vertical-align:top}
+  tr:nth-child(even) td{background:rgba(255,250,241,.8)}
+  .photo{border-radius:3mm;background-size:cover;background-position:center}
+  .stat{text-align:center}
+  .stat .big{font-family:var(--serif);font-size:30pt;font-weight:700;color:var(--maroon);line-height:1}
+  .stat .lbl{font-size:8pt;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-top:1mm}
+  .pill{display:inline-block;font-size:7.5pt;font-weight:600;padding:.6mm 2.2mm;border-radius:5mm;margin:0 1mm 1mm 0}
+  .hi{background:#5a0f0f;color:#fff}.md{background:#b8893f;color:#fff}.lo{background:#e3d6bd;color:#5a3d2e}
+
+  /* cover */
+  .cover{padding:0;color:#f5e6c8;background:#1a0505}
+  .cover .bg{position:absolute;inset:0;background:url(img/facade-bay-night.jpg) center/cover;filter:saturate(1.05)}
+  .cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,5,5,.55) 0%,rgba(26,5,5,.15) 35%,rgba(26,5,5,.75) 70%,rgba(26,5,5,.96) 100%)}
+  .cover .inner{position:absolute;left:18mm;right:18mm;bottom:24mm}
+  .cover .logo{position:absolute;top:20mm;left:18mm;width:72mm}
+  .cover h1{color:#fff;font-size:48pt;line-height:1;margin:3mm 0 4mm}
+  .cover h1 em{color:var(--brass-light);font-style:italic;font-weight:500}
+  .cover .kicker{color:var(--brass-light)}
+  .cover p{font-size:12pt;max-width:140mm;color:#eadbc0}
+  .cover .meta{margin-top:8mm;display:flex;gap:10mm;font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-light)}
+
+  /* funnel */
+  .funnel{display:flex;flex-direction:column;align-items:center;gap:1.6mm;margin:4mm 0}
+  .funnel div{color:#fff;text-align:center;padding:2.4mm 0;border-radius:2mm;font-weight:600;font-size:9.5pt;display:flex;justify-content:space-between;padding-left:5mm;padding-right:5mm}
+  .funnel span{font-weight:400;opacity:.9;font-size:8.5pt}
+
+  .cal td,.cal th{text-align:center;padding:1.6mm 1mm;font-size:8pt}
+  .cal td:first-child,.cal th:first-child{text-align:left;width:34mm}
+  .d3{background:#5a0f0f!important;color:#fff}.d2{background:#b8893f!important;color:#fff}.d1{background:#ecdcbc!important}
+  .check td:first-child{width:7mm}
+  .box{display:inline-block;width:3.4mm;height:3.4mm;border:1.4px solid var(--brass);border-radius:.8mm;vertical-align:middle}
+  .toc li{display:flex;justify-content:space-between;border-bottom:1px dotted rgba(90,15,15,.3);padding:1.7mm 0;font-size:10.5pt}
+  .toc li span:first-child b{font-family:var(--serif);font-size:13pt;color:var(--brass);margin-right:3mm}
+</style>
+</head>
+<body>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <div class="bg"></div><div class="shade"></div>
+  <img class="logo" src="img/logo.png" alt="Gauri Niwas Heritage">
+  <div class="inner">
+    <div class="kicker">Growth &amp; Bookings Plan · 2027</div>
+    <h1>Fill every room,<br><em>season after season</em></h1>
+    <p>A simple, step-by-step marketing plan to get Gauri Niwas Heritage found, chosen and booked, with most bookings coming directly on WhatsApp.</p>
+    <div class="meta"><span>Uzan Bazar, Guwahati</span><span>10 rooms</span><span>Prepared December 2026</span></div>
+  </div>
+  <div class="cover-foot">© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</div>
+</section>
+
+<!-- 2. CONTENTS + HOW TO USE -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">Inside this plan</div>
+  <h2>Contents</h2>
+  <ol class="toc" style="list-style:none;margin:4mm 0 8mm">
+    <li><span><b>01</b>The plan on one page</span><span>3</span></li>
+    <li><span><b>02</b>Where we stand today</span><span>4</span></li>
+    <li><span><b>03</b>Who our guests are</span><span>5</span></li>
+    <li><span><b>04</b>The guest journey</span><span>6</span></li>
+    <li><span><b>05</b>Get found on Google</span><span>7</span></li>
+    <li><span><b>06</b>The reviews engine</span><span>8</span></li>
+    <li><span><b>07</b>Booking sites &amp; booking direct</span><span>9</span></li>
+    <li><span><b>08</b>WhatsApp: your booking desk</span><span>10</span></li>
+    <li><span><b>09</b>The website</span><span>11</span></li>
+    <li><span><b>10</b>Instagram &amp; Reels</span><span>12</span></li>
+    <li><span><b>11</b>Partners, agents &amp; creators</span><span>13</span></li>
+    <li><span><b>12</b>Experiences &amp; packages</span><span>14</span></li>
+    <li><span><b>13</b>Seasons &amp; smart pricing</span><span>15</span></li>
+    <li><span><b>14</b>The 90-day action plan</span><span>16</span></li>
+    <li><span><b>15</b>Monthly scorecard &amp; budget</span><span>17</span></li>
+  </ol>
+  <div class="callout light">
+    <b>How to use this plan.</b> You don't need to do everything at once. Start with the 90-day action plan on page 16 and tick off one week at a time. Every other page explains the <i>why</i> and gives you ready-to-use messages you can copy.
+  </div>
+  <div class="grid3" style="margin-top:4mm">
+    <div class="card"><span class="pill hi">High impact</span><p class="small">Do these first; they bring bookings fastest.</p></div>
+    <div class="card"><span class="pill md">Medium</span><p class="small">Builds steady demand over 2–3 months.</p></div>
+    <div class="card"><span class="pill lo">Nice to have</span><p class="small">Do when the basics are running well.</p></div>
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>2</span></div>
+</section>
+
+<!-- 3. ONE PAGE -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">01 · Summary</div>
+  <h2>The plan on one page</h2>
+  <p class="lead">Guests book a place they can <b>find</b>, <b>trust</b> and <b>reach easily</b>. Everything in this plan strengthens one of those three things.</p>
+
+  <div class="grid3">
+    <div class="card dark"><h4>1 · Get found</h4><p class="small">Google Maps, booking sites, Instagram and travel partners put Gauri Niwas in front of people already planning a Guwahati trip.</p></div>
+    <div class="card dark"><h4>2 · Get chosen</h4><p class="small">Great photos, many 5-star reviews, a clear website and fast, friendly replies turn lookers into guests.</p></div>
+    <div class="card dark"><h4>3 · Get booked &amp; back</h4><p class="small">Easy WhatsApp booking, a book-direct offer and staying in touch make guests return and recommend you.</p></div>
+  </div>
+
+  <h3>Our goals for the first 90 days</h3>
+  <div class="grid3" style="margin:3mm 0 5mm">
+    <div class="card stat"><div class="big">50+</div><div class="lbl">Google reviews</div></div>
+    <div class="card stat"><div class="big">&lt;15 min</div><div class="lbl">WhatsApp reply time</div></div>
+    <div class="card stat"><div class="big">40%</div><div class="lbl">Bookings that come direct</div></div>
+  </div>
+  <p class="small muted">These are suggested starting targets. Adjust them after the first month once you can see real numbers.</p>
+
+  <h3>The 7 moves that matter most</h3>
+  <div class="step"><span class="num">1</span><div><h4>Claim and polish the Google Business Profile</h4><p class="small">Most guests find guest houses on Google Maps. This is free and the biggest single lever.</p></div></div>
+  <div class="step"><span class="num">2</span><div><h4>Ask every guest for a review</h4><p class="small">QR card in the room + a WhatsApp message at checkout.</p></div></div>
+  <div class="step"><span class="num">3</span><div><h4>List on booking sites, convert to direct</h4><p class="small">Booking.com, MakeMyTrip/Goibibo, Airbnb, Agoda bring new guests; a "book direct" perk wins repeat ones.</p></div></div>
+  <div class="step"><span class="num">4</span><div><h4>Run WhatsApp like a front desk</h4><p class="small">Quick replies, catalog, labels, and a reply within 15 minutes.</p></div></div>
+  <div class="step"><span class="num">5</span><div><h4>Post 4 Reels a week</h4><p class="small">The lamp-lit facade at night is your most shareable asset.</p></div></div>
+  <div class="step"><span class="num">6</span><div><h4>Partner with agents, corporates and creators</h4><p class="small">Kamakhya, Kaziranga and Meghalaya trips all pass through Guwahati.</p></div></div>
+  <div class="step"><span class="num">7</span><div><h4>Measure monthly, double down on what works</h4><p class="small">One simple scorecard (page 17).</p></div></div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>3</span></div>
+</section>
+
+<!-- 4. WHERE WE STAND -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">02 · Starting point</div>
+  <h2>Where we stand today</h2>
+  <p class="lead">An honest look at what we can build on, and the usual gaps that hold a guest house back. Tick the ones that apply.</p>
+  <div class="grid2" style="margin-bottom:5mm">
+    <div class="photo" style="height:52mm;background-image:url(img/facade-lawn-night.jpg)"></div>
+    <div class="photo" style="height:52mm;background-image:url(img/king-room-bay-window.jpg)"></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <span class="tag">Strengths</span>
+      <ul class="dot small">
+        <li><b>A real heritage house</b>: the lit facade and lawn look stunning at night, ideal for photos and Reels.</li>
+        <li><b>Central location</b> in Uzan Bazar, a short walk to the Brahmaputra riverfront and Sati Sadhini Park.</li>
+        <li><b>10 rooms</b>: big enough for groups and weddings, small enough to feel personal.</li>
+        <li><b>Family suites</b> (two rooms) that hotels rarely offer.</li>
+        <li><b>Lawn, conference room, kitchen, cook on request, 24h security, free WiFi.</b></li>
+        <li><b>New website</b> with WhatsApp booking and corporate rates.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag" style="background:var(--maroon)">Gaps to check</span>
+      <ul class="tick small">
+        <li><b>Too few online reviews</b>, so new guests can't see proof that others loved their stay.</li>
+        <li><b>Not showing on Google Maps</b> for searches like "homestay in Guwahati".</li>
+        <li><b>Relying on word of mouth</b> and phone calls, which are hard to grow.</li>
+        <li><b>No regular social media</b> showing the house and neighbourhood.</li>
+        <li><b>Not tracking</b> where enquiries come from.</li>
+        <li><b>Website details still missing</b> (see page 11).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout">
+    <b>The big opportunity:</b> Guwahati is the gateway to the whole North-East. Pilgrims to Kamakhya, travellers heading to Kaziranga, Shillong and Tawang, families visiting hospitals and business visitors all need a night or more in the city. Most of them have never heard of a heritage stay in Uzan Bazar. Our job is simply to show them.
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>4</span></div>
+</section>
+
+<!-- 5. GUESTS -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">03 · Audience</div>
+  <h2>Who our guests are</h2>
+  <p class="lead">Six kinds of guests already come to Guwahati. Speak to each one in their own language.</p>
+  <div class="grid2">
+    <div class="card"><span class="tag">Pilgrims</span><h4>Kamakhya &amp; temple visitors</h4><p class="small"><b>Want:</b> clean, safe, peaceful, vegetarian meals, early starts.<br><b>Say:</b> "A peaceful heritage stay, a short drive to Kamakhya."<br><b>Find them:</b> pilgrimage agents, temple-trip groups, Google searches near Kamakhya.<br><b>Peak:</b> Ambubachi Mela (June), Navratri, Durga Puja.</p></div>
+    <div class="card"><span class="tag">Travellers</span><h4>Kaziranga, Shillong &amp; Tawang trips</h4><p class="small"><b>Want:</b> a comfortable night before or after a long drive, good food, local tips.<br><b>Say:</b> "Your Guwahati base: arrive, rest, explore old Guwahati."<br><b>Find them:</b> tour operators, booking sites, Instagram.<br><b>Peak:</b> October to April.</p></div>
+    <div class="card"><span class="tag">Families</span><h4>Families &amp; hospital visitors</h4><p class="small"><b>Want:</b> space, a kitchen, weekly rates, calm surroundings.<br><b>Say:</b> "Two-room family suites with home-cooked meals on request."<br><b>Find them:</b> hospital help desks, Google Maps, word of mouth.<br><b>Peak:</b> all year.</p></div>
+    <div class="card"><span class="tag">Business</span><h4>Corporate, government &amp; NGO</h4><p class="small"><b>Want:</b> fixed rates, invoices, WiFi, a meeting room, reliability.<br><b>Say:</b> "Corporate rates, conference room, central location."<br><b>Find them:</b> LinkedIn, admin and HR teams, email outreach.<br><b>Peak:</b> weekdays, all year.</p></div>
+    <div class="card"><span class="tag">Events</span><h4>Weddings &amp; family functions</h4><p class="small"><b>Want:</b> rooms for many relatives in one place, a lawn, flexibility.<br><b>Say:</b> "Book the whole house: 10 rooms and a lawn for your family."<br><b>Find them:</b> wedding planners, caterers, banquet halls.<br><b>Peak:</b> wedding season (roughly Nov–Feb and Apr–May).</p></div>
+    <div class="card"><span class="tag">Locals</span><h4>Weekend &amp; staycation guests</h4><p class="small"><b>Want:</b> something special nearby: a romantic night, a birthday.<br><b>Say:</b> "A heritage night in the heart of old Guwahati."<br><b>Find them:</b> Instagram, local food and event pages.<br><b>Peak:</b> weekends, festivals, Valentine's, New Year.</p></div>
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>5</span></div>
+</section>
+
+<!-- 6. JOURNEY -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">04 · How people book</div>
+  <h2>The guest journey</h2>
+  <p class="lead">Every booking follows the same path. If one step is weak, guests drop out. Here's what to do at each step.</p>
+  <div class="funnel">
+    <div style="width:100%;background:#2a0808">Discover <span>Google Maps, booking sites, Instagram, a friend</span></div>
+    <div style="width:92%;background:#4a0c0c">Look <span>Photos, reviews, website, prices</span></div>
+    <div style="width:84%;background:#5a0f0f">Ask <span>WhatsApp, call, enquiry form</span></div>
+    <div style="width:76%;background:#7a3b1d">Book <span>Confirm dates, advance payment</span></div>
+    <div style="width:68%;background:#96652a">Stay <span>Welcome, room, food, local tips</span></div>
+    <div style="width:60%;background:#b8893f">Review <span>Google, booking site</span></div>
+    <div style="width:52%;background:#caa463">Return &amp; refer <span>Offers, festival greetings</span></div>
+  </div>
+  <table>
+    <tr><th style="width:22%">Step</th><th>What to do</th><th style="width:26%">Page</th></tr>
+    <tr><td><b>Discover</b></td><td>Google Business Profile, booking-site listings, Reels, partners</td><td>7, 9, 12, 13</td></tr>
+    <tr><td><b>Look</b></td><td>Best photos first, 50+ reviews, clear "from" prices on the website</td><td>8, 11</td></tr>
+    <tr><td><b>Ask</b></td><td>Reply on WhatsApp within 15 minutes with a friendly, ready-made answer</td><td>10</td></tr>
+    <tr><td><b>Book</b></td><td>Simple confirmation message, clear advance and cancellation terms</td><td>10</td></tr>
+    <tr><td><b>Stay</b></td><td>Warm welcome, a local map, a small surprise (Assamese tea, a sweet)</td><td>14</td></tr>
+    <tr><td><b>Review</b></td><td>QR card in room, WhatsApp review request at checkout</td><td>8</td></tr>
+    <tr><td><b>Return</b></td><td>Save the guest's number, send festival offers 1–2 times a month</td><td>10</td></tr>
+  </table>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>6</span></div>
+</section>
+
+<!-- 7. GOOGLE -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">05 · Get found <span class="pill hi" style="margin-left:2mm">High impact</span></div>
+  <h2>Get found on Google</h2>
+  <p class="lead">When someone searches "homestay in Guwahati" or "hotel near Kamakhya", Google shows a map with three places. Our goal is to be one of them. It's free.</p>
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">Set it up (week 1)</h3>
+      <div class="step"><span class="num">1</span><div><h4>Claim the profile</h4><p class="small">Go to business.google.com, search "Gauri Niwas Heritage", claim or create it, and verify (by phone, video or postcard).</p></div></div>
+      <div class="step"><span class="num">2</span><div><h4>Choose the right categories</h4><p class="small">Main: <b>Guest house</b>. Add: <b>Homestay</b>, <b>Heritage hotel</b> (if offered), <b>Bed &amp; breakfast</b>.</p></div></div>
+      <div class="step"><span class="num">3</span><div><h4>Fill in everything</h4><p class="small">Exact map pin, address, all phone numbers, WhatsApp, website, check-in/out times, amenities (WiFi, parking, lawn, meeting room).</p></div></div>
+      <div class="step"><span class="num">4</span><div><h4>Upload 30+ photos</h4><p class="small">Night facade as cover, then rooms, bathrooms, lawn, the gate, the riverfront. Add 3–5 new photos every month.</p></div></div>
+      <div class="step"><span class="num">5</span><div><h4>Write a strong description</h4><p class="small">Use the words guests search for (example on the right).</p></div></div>
+    </div>
+    <div>
+      <div class="script" data-label="Business description (copy)">Gauri Niwas Heritage is a heritage guest house and homestay in Uzan Bazar, Guwahati, a short walk from the Brahmaputra riverfront and Sati Sadhini Park. Choose from 4 king-size heritage rooms and 6 two-room family suites, with a lawn garden, conference room, free WiFi, 24-hour security and home-cooked Assamese meals on request. Ideal for families, Kamakhya pilgrims, Kaziranga and Shillong travellers and business guests. Book direct on WhatsApp: 78968 29962.</div>
+      <h3>Keep it alive (every week)</h3>
+      <ul class="tick small">
+        <li>Post one update: an offer, a festival greeting, a Reel, a new photo.</li>
+        <li>Reply to every review within 2 days.</li>
+        <li>Answer questions in the "Q&amp;A" section. You can also add common questions yourself.</li>
+        <li>Check that hours and phone numbers are still correct.</li>
+      </ul>
+      <div class="callout light small"><b>Words that help you show up:</b> heritage homestay Guwahati · guest house Uzan Bazar · stay near Brahmaputra riverfront · hotel near Kamakhya · family suite Guwahati · guest house near Guwahati railway station.</div>
+      <div class="callout small"><b>Also list on:</b> Bing Places, Apple Maps (Business Connect) and Justdial. Use exactly the same name, address and phone everywhere.</div>
+    </div>
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>7</span></div>
+</section>
+
+<!-- 8. REVIEWS -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">06 · Get chosen <span class="pill hi" style="margin-left:2mm">High impact</span></div>
+  <h2>The reviews engine</h2>
+  <p class="lead">Reviews are the first thing new guests read. A place with 80 reviews at 4.7 stars gets far more bookings than one with 5 reviews, even at the same price. Make asking for a review a daily habit.</p>
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">How to get 50 reviews in 90 days</h3>
+      <div class="step"><span class="num">1</span><div><h4>QR card in every room</h4><p class="small">A small, nicely printed card by the bed, linked to the Google review page.</p></div></div>
+      <div class="step"><span class="num">2</span><div><h4>Ask in person at checkout</h4><p class="small">"Did you enjoy your stay? It would mean a lot if you shared it on Google."</p></div></div>
+      <div class="step"><span class="num">3</span><div><h4>Follow up on WhatsApp</h4><p class="small">Send the message below the same evening, with the direct review link.</p></div></div>
+      <div class="step"><span class="num">4</span><div><h4>Reply to every review</h4><p class="small">Thank good ones; answer bad ones calmly and fix the problem.</p></div></div>
+      <div class="callout light small"><b>Never</b> buy reviews or write fake ones. Google removes them and can suspend the profile. Never offer discounts in exchange for 5 stars; just ask for honest feedback.</div>
+    </div>
+    <div>
+      <div class="script" data-label="QR room card">
+        <b style="font-family:var(--serif);font-size:13pt">Enjoying your stay?</b><br>
+        We're a small family-run heritage home, and every review helps other travellers find us.<br>Scan to leave a review on Google. Thank you! 🙏<br><i>— The Gauri Niwas family</i>
+      </div>
+      <div class="script wa" data-label="WhatsApp after checkout">
+        Namaskar [Name]! Thank you for staying at Gauri Niwas Heritage. We hope you enjoyed old Guwahati. 🌿<br><br>
+        If you have a minute, a short Google review would help our small family-run home a lot:<br>[review link]<br><br>
+        Hope to welcome you back soon!
+      </div>
+      <div class="script" data-label="Reply to a good review">Thank you so much, [Name]! We're delighted you enjoyed the room and the evenings on the lawn. Looking forward to hosting you again in Guwahati.</div>
+      <div class="script" data-label="Reply to a bad review">Dear [Name], thank you for your honest feedback, and we're sorry about [issue]. We have [what you fixed]. We'd love the chance to host you again and show you a better stay. Please message us on 78968 29962.</div>
+    </div>
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>8</span></div>
+</section>
+
+<!-- 9. OTA -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">07 · Booking sites <span class="pill hi" style="margin-left:2mm">High impact</span></div>
+  <h2>Booking sites &amp; booking direct</h2>
+  <p class="lead">Booking sites (also called OTAs) are where many travellers search first. They charge a commission on each booking, so use them to <b>meet new guests</b>, then win those guests back <b>directly</b> next time.</p>
+  <table style="margin-bottom:5mm">
+    <tr><th>Site</th><th>Best for</th><th>Tip</th></tr>
+    <tr><td><b>Booking.com</b></td><td>Indian and foreign travellers, last-minute stays</td><td>Fill every amenity; enable "Genius" discounts once reviews grow</td></tr>
+    <tr><td><b>MakeMyTrip / Goibibo</b></td><td>Indian families and business travellers</td><td>One listing covers both sites; respond to guest questions quickly</td></tr>
+    <tr><td><b>Airbnb</b></td><td>Couples, young travellers, longer stays</td><td>Lead with the heritage story and night photos</td></tr>
+    <tr><td><b>Agoda</b></td><td>Travellers from Asia and the North-East</td><td>Keep rates the same as other sites</td></tr>
+  </table>
+  <div class="grid2">
+    <div class="card">
+      <h4>Avoid double bookings</h4>
+      <p class="small">With 10 rooms on 4 sites plus WhatsApp, use a <b>channel manager</b> (for example eZee, STAAH or RateGain). It updates room availability on all sites at once when one room is booked.</p>
+      <p class="small">Until then, keep <b>one booking register</b> (a shared Google Sheet or diary) and update it immediately.</p>
+    </div>
+    <div class="card">
+      <h4>Commission check</h4>
+      <p class="small">Booking sites commonly take around 15–25% per booking (check your own contract). On a ₹3,500 room night, that can be ₹500–₹900. Every guest who books direct next time saves that.</p>
+    </div>
+  </div>
+  <h3>Turn booking-site guests into direct guests</h3>
+  <div class="grid3">
+    <div class="card dark"><h4>Book-direct perk</h4><p class="small">"Book directly on WhatsApp and get <b>10% off</b> or <b>free breakfast</b> or <b>free airport pickup</b>."</p></div>
+    <div class="card dark"><h4>Tell them during the stay</h4><p class="small">Put the offer on the room card and mention it warmly at checkout.</p></div>
+    <div class="card dark"><h4>Save their number</h4><p class="small">Add every guest to your WhatsApp list (with their permission) for future offers.</p></div>
+  </div>
+  <p class="small muted" style="margin-top:3mm">Check each booking site's rules on contacting guests and on rate parity before running offers.</p>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>9</span></div>
+</section>
+
+<!-- 10. WHATSAPP -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">08 · Get booked <span class="pill hi" style="margin-left:2mm">High impact</span></div>
+  <h2>WhatsApp: your booking desk</h2>
+  <p class="lead">The website sends every enquiry to WhatsApp. The faster and friendlier the reply, the more enquiries turn into bookings. <b>Aim to reply within 15 minutes</b> between 8 am and 10 pm.</p>
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">Set up WhatsApp Business (free)</h3>
+      <ul class="tick small">
+        <li><b>Profile:</b> logo, address, website, hours, email.</li>
+        <li><b>Catalog:</b> add "King Heritage Room, from ₹3,500" and "Family Suite, from ₹5,500" with photos.</li>
+        <li><b>Greeting message:</b> automatic welcome for new chats.</li>
+        <li><b>Away message:</b> for late nights ("We'll reply by 8 am").</li>
+        <li><b>Quick replies:</b> type "/rates", "/location", "/confirm" to send ready answers.</li>
+        <li><b>Labels:</b> track each chat: <span class="pill lo">New enquiry</span><span class="pill md">Quoted</span><span class="pill hi">Booked</span><span class="pill lo">Stayed</span><span class="pill lo">Review asked</span></li>
+        <li><b>Broadcast list:</b> past guests who agreed to receive offers. Send 1–2 messages a month, not more.</li>
+      </ul>
+      <div class="callout small"><b>Tip:</b> one person should "own" WhatsApp each day so no enquiry is missed. If several people share it, use WhatsApp Business on linked devices.</div>
+    </div>
+    <div>
+      <div class="script wa" data-label="Greeting (automatic)">Namaskar! 🙏 Welcome to Gauri Niwas Heritage, Uzan Bazar, Guwahati. Please share your dates, number of guests and room preference, and we'll send availability and our best rate.</div>
+      <div class="script wa" data-label="/rates">Thank you for your enquiry! For [dates], [guests]:<br>• King Heritage Room: ₹[rate]/night<br>• Family Suite (2 rooms): ₹[rate]/night<br>Includes free WiFi, lawn access, 24h security. Home-cooked meals on request. Shall I hold a room for you?</div>
+      <div class="script wa" data-label="/confirm">Your booking is confirmed! ✅<br>[Name] · [Room] · [Check-in] to [Check-out]<br>Advance received: ₹[amount]<br>Address: Ward Street, Uzan Bazar, Guwahati 781001<br>Map: [Google Maps link]<br>Please carry a government photo ID. See you soon!</div>
+      <div class="script wa" data-label="/location">We're on Ward Street, Uzan Bazar, about a 3-minute walk from the Brahmaputra riverfront. Map: [link]. From the railway station it's a short drive.</div>
+    </div>
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>10</span></div>
+</section>
+
+<!-- 11. WEBSITE -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">09 · Online home</div>
+  <h2>The website</h2>
+  <p class="lead">gauriniwasheritage.com is built to turn visitors into WhatsApp enquiries. It works on phones, loads fast, and is set up for Google and AI search tools.</p>
+  <div class="grid2">
+    <div class="card">
+      <span class="tag">Already done</span>
+      <ul class="dot small">
+        <li>Rooms with "from" prices and photo sliders</li>
+        <li>Booking bar that pre-fills a WhatsApp message with dates</li>
+        <li>Floating WhatsApp button and "Call / Book" bar on phones</li>
+        <li>Gallery, experiences, "Explore on foot" with map links</li>
+        <li>Corporate page with tariff and enquiry form</li>
+        <li>FAQ, Terms and Privacy pages</li>
+        <li>Google-friendly setup: structured data, sitemap, social share image</li>
+        <li>AI-search friendly (ChatGPT, Perplexity, Google AI)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag" style="background:var(--maroon)">Needed from the owner</span>
+      <ul class="tick small">
+        <li>Real history of the house (year built, family story)</li>
+        <li>Instagram and Facebook page links</li>
+        <li>Google review link (after the profile is set up)</li>
+        <li>Exact Google Maps pin</li>
+        <li>Check-in / check-out times, smoking and pet policy</li>
+        <li>Free form-service key (Web3Forms) so forms arrive by email</li>
+        <li>Google Analytics ID to count visitors and WhatsApp clicks</li>
+        <li>Real guest reviews to show on the site</li>
+      </ul>
+    </div>
+  </div>
+  <h3>Make the website work harder</h3>
+  <div class="grid3">
+    <div class="card"><h4>Share the link everywhere</h4><p class="small">Instagram bio, Google profile, WhatsApp profile, email signature, visiting cards, room cards.</p></div>
+    <div class="card"><h4>Keep prices current</h4><p class="small">Update "from" prices each season so they match WhatsApp quotes.</p></div>
+    <div class="card"><h4>Add new photos</h4><p class="small">Seasonal photos (Bihu, Durga Puja lights, winter mornings) keep it fresh.</p></div>
+  </div>
+  <div class="callout light small" style="margin-top:5mm"><b>Next step for growth:</b> add short guide pages such as "Where to stay near Kamakhya", "Guwahati to Kaziranga: where to stay" and "Things to do in Uzan Bazar". These bring in visitors searching for those trips.</div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>11</span></div>
+</section>
+
+<!-- 12. INSTAGRAM -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">10 · Go viral <span class="pill md" style="margin-left:2mm">Medium</span></div>
+  <h2>Instagram &amp; Reels</h2>
+  <p class="lead">Short videos are how places go viral in India today. The house glowing at night, the lawn and the riverfront are made for Reels. Post <b>4 Reels a week</b>, shot on a phone.</p>
+  <div class="grid3" style="margin-bottom:4mm">
+    <div class="photo" style="height:40mm;background-image:url(img/facade-festive-lights.jpg)"></div>
+    <div class="photo" style="height:40mm;background-image:url(img/lawn-seating-night.jpg)"></div>
+    <div class="photo" style="height:40mm;background-image:url(img/riverfront-promenade.jpg)"></div>
+  </div>
+  <h3 style="margin-top:0">10 Reel ideas that work</h3>
+  <div class="grid2 small">
+    <ul class="dot">
+      <li><b>Day to night:</b> the facade at golden hour as the lamps come on</li>
+      <li><b>Room tour in 15 seconds</b> with trending music</li>
+      <li><b>"3 minutes from our gate to the Brahmaputra"</b>: a walking video</li>
+      <li><b>Uzan Bazar street-food crawl</b> near the house</li>
+      <li><b>Assamese breakfast</b> made in our kitchen</li>
+    </ul>
+    <ul class="dot">
+      <li><b>The story of the house</b>: old photos, the family, the name</li>
+      <li><b>Guest moments</b> (with permission): a birthday on the lawn</li>
+      <li><b>Festival specials:</b> Bihu, Durga Puja and Diwali lights</li>
+      <li><b>"Where to go from Guwahati"</b>: Kamakhya, Shillong, Kaziranga tips</li>
+      <li><b>Before/after:</b> room set-up, flowers, turndown</li>
+    </ul>
+  </div>
+  <h3>A simple weekly rhythm</h3>
+  <table>
+    <tr><th>Mon</th><th>Wed</th><th>Fri</th><th>Sun</th><th>Daily</th></tr>
+    <tr><td>Room or house Reel</td><td>Neighbourhood / food Reel</td><td>Story or guest moment</td><td>Offer or festival post</td><td>2–3 Stories: behind the scenes, reply to comments</td></tr>
+  </table>
+  <div class="grid2" style="margin-top:4mm">
+    <div class="callout small"><b>Every post:</b> geotag "Uzan Bazar, Guwahati", use trending audio, write a short caption ending with "Book on WhatsApp: link in bio", and post the same Reel to Facebook and YouTube Shorts.</div>
+    <div class="callout light small"><b>Hashtags (mix 8–12):</b> #Guwahati #GuwahatiDiaries #Assam #NortheastIndia #UzanBazar #HeritageStay #Homestay #AssamTourism #Brahmaputra #Kamakhya #TravelIndia #IncredibleIndia</div>
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>12</span></div>
+</section>
+
+<!-- 13. PARTNERS -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">11 · Partnerships <span class="pill md" style="margin-left:2mm">Medium</span></div>
+  <h2>Partners, agents &amp; creators</h2>
+  <p class="lead">Other people already sell trips to our guests. Partnering with them brings steady, repeat bookings.</p>
+  <table style="margin-bottom:4mm">
+    <tr><th style="width:26%">Partner</th><th>What to offer</th><th style="width:30%">How to reach</th></tr>
+    <tr><td><b>Tour operators</b> (Kaziranga, Meghalaya, Arunachal)</td><td>Agent rate or a fixed commission per booking; quick WhatsApp confirmations</td><td>Visit their Guwahati offices, Google and Instagram search</td></tr>
+    <tr><td><b>Pilgrimage agents</b> (Kamakhya)</td><td>Group rates, early breakfast, cab tie-up</td><td>Temple-area agents, Facebook groups</td></tr>
+    <tr><td><b>Corporates, PSUs, NGOs</b></td><td>Corporate tariff, monthly billing, meeting room</td><td>LinkedIn, admin/HR email, corporate page link</td></tr>
+    <tr><td><b>Wedding planners &amp; caterers</b></td><td>Whole-house block booking, lawn for small functions</td><td>Banquet halls, caterers, planners on Instagram</td></tr>
+    <tr><td><b>Hospitals</b></td><td>Weekly rates for patients' families</td><td>Patient help desks, a printed card</td></tr>
+    <tr><td><b>Cab &amp; airport taxi drivers</b></td><td>A small thank-you per guest referred</td><td>Railway station and airport taxi stands</td></tr>
+  </table>
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">Creator (influencer) stays</h3>
+      <ul class="tick small">
+        <li>Pick 5–10 North-East travel or food creators with 10k–100k followers and real comments.</li>
+        <li>Offer a free night (with dinner) in exchange for 1 Reel + 3 Stories tagging the Gauri Niwas Instagram page.</li>
+        <li>Agree in writing first: dates, posts, and that you may reshare.</li>
+        <li>Time it before peak seasons: Bihu, Durga Puja, winter.</li>
+        <li>Ask them to say "book on WhatsApp" and add the link.</li>
+      </ul>
+    </div>
+    <div class="script" data-label="Email to corporates (copy)">
+      <b>Subject: Corporate stays in central Guwahati, Gauri Niwas Heritage</b><br><br>
+      Dear [Name],<br>Gauri Niwas Heritage is a 10-room heritage guest house in Uzan Bazar, close to the riverfront and city offices. We offer corporate rates, free WiFi, a conference room, 24-hour security and home-cooked meals.<br><br>
+      Our corporate tariff is here: gauriniwasheritage.com/corporate<br>We'd be happy to set up monthly billing for your team.<br><br>
+      Warm regards,<br>Monalisa Barooah · 78968 29962
+    </div>
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>13</span></div>
+</section>
+
+<!-- 14. EXPERIENCES -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">12 · Reasons to book <span class="pill md" style="margin-left:2mm">Medium</span></div>
+  <h2>Experiences &amp; packages</h2>
+  <p class="lead">People don't just book a room; they book a memory. Small, special experiences get talked about, photographed and shared.</p>
+  <div class="grid3" style="margin-bottom:5mm">
+    <div class="card"><div class="photo" style="height:32mm;margin-bottom:3mm;background-image:url(img/lawn-seating-night.jpg)"></div><h4>Heritage evening on the lawn</h4><p class="small">Assamese tea tasting, pitha, soft Bihu music under the lamps. Weekly or on request.</p></div>
+    <div class="card"><div class="photo" style="height:32mm;margin-bottom:3mm;background-image:url(img/riverfront-walk.jpg)"></div><h4>Riverfront sunset walk</h4><p class="small">A guided 3-minute walk to the Brahmaputra, with stories of old Guwahati.</p></div>
+    <div class="card"><div class="photo" style="height:32mm;margin-bottom:3mm;background-image:url(img/uzanbazar-night-market.jpg)"></div><h4>Old Guwahati food walk</h4><p class="small">Street food and sweets of Uzan Bazar with the host or a local guide.</p></div>
+  </div>
+  <h3 style="margin-top:0">Ready-made packages</h3>
+  <table>
+    <tr><th>Package</th><th>Includes</th><th>For</th></tr>
+    <tr><td><b>Kamakhya Darshan Stay</b></td><td>1–2 nights, early breakfast, cab to Kamakhya and back</td><td>Pilgrims, families</td></tr>
+    <tr><td><b>Kaziranga Transit Night</b></td><td>Late check-in or early checkout, packed breakfast, cab contact</td><td>Wildlife travellers</td></tr>
+    <tr><td><b>Guwahati + Shillong</b></td><td>3 nights, one day trip to Shillong with a trusted driver</td><td>Couples, families</td></tr>
+    <tr><td><b>Heritage Staycation</b></td><td>1 night, lawn dinner, late checkout</td><td>Local couples, birthdays</td></tr>
+    <tr><td><b>Whole-House Celebration</b></td><td>All 10 rooms, lawn use, catering contacts</td><td>Weddings, reunions</td></tr>
+    <tr><td><b>Long-Stay Care</b></td><td>Weekly rate, kitchen access, laundry</td><td>Hospital visitors, project staff</td></tr>
+  </table>
+  <div class="callout light small" style="margin-top:4mm"><b>Pricing packages:</b> add up the room rate, the cab or meal cost, and a small margin. Show one clear "from ₹…" price. Post each package on Google, Instagram and WhatsApp.</div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>14</span></div>
+</section>
+
+<!-- 15. SEASONS -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">13 · Timing</div>
+  <h2>Seasons &amp; smart pricing</h2>
+  <p class="lead">Demand in Guwahati rises and falls through the year. Charge more when demand is high, and use offers to fill rooms when it's quiet. Festival dates shift each year, so check the calendar.</p>
+  <table class="cal" style="margin-bottom:3mm">
+    <tr><th>Guest type</th><th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th><th>May</th><th>Jun</th><th>Jul</th><th>Aug</th><th>Sep</th><th>Oct</th><th>Nov</th><th>Dec</th></tr>
+    <tr><td>Leisure travellers</td><td class="d3"></td><td class="d3"></td><td class="d2"></td><td class="d2"></td><td class="d1"></td><td></td><td></td><td></td><td class="d1"></td><td class="d2"></td><td class="d3"></td><td class="d3"></td></tr>
+    <tr><td>Pilgrims</td><td class="d1"></td><td class="d1"></td><td class="d1"></td><td class="d1"></td><td class="d1"></td><td class="d3"></td><td class="d1"></td><td class="d1"></td><td class="d2"></td><td class="d3"></td><td class="d1"></td><td class="d1"></td></tr>
+    <tr><td>Weddings</td><td class="d3"></td><td class="d3"></td><td class="d1"></td><td class="d2"></td><td class="d2"></td><td></td><td></td><td></td><td></td><td class="d1"></td><td class="d3"></td><td class="d3"></td></tr>
+    <tr><td>Corporate</td><td class="d2"></td><td class="d2"></td><td class="d2"></td><td class="d2"></td><td class="d2"></td><td class="d2"></td><td class="d2"></td><td class="d2"></td><td class="d2"></td><td class="d1"></td><td class="d2"></td><td class="d1"></td></tr>
+    <tr><td>Local staycations</td><td class="d2"></td><td class="d2"></td><td class="d1"></td><td class="d3"></td><td class="d1"></td><td class="d1"></td><td class="d1"></td><td class="d1"></td><td class="d1"></td><td class="d3"></td><td class="d2"></td><td class="d3"></td></tr>
+  </table>
+  <p class="small"><span class="pill hi">High demand</span><span class="pill md">Medium</span><span class="pill lo">Low</span> <span class="muted">Indicative only; adjust with your own booking history.</span></p>
+  <div class="grid2" style="margin-top:3mm">
+    <div class="card">
+      <h4>Key dates to plan for</h4>
+      <ul class="dot small">
+        <li><b>Mid-Jan:</b> Magh Bihu; winter tourist peak</li>
+        <li><b>Mid-Apr:</b> Rongali (Bohag) Bihu</li>
+        <li><b>June:</b> Ambubachi Mela at Kamakhya: book-out time, plan early</li>
+        <li><b>Jun–Sep:</b> monsoon, quieter for leisure</li>
+        <li><b>Sep/Oct:</b> Durga Puja; Navratri</li>
+        <li><b>Oct/Nov:</b> Diwali; Kaziranga season opens</li>
+        <li><b>Dec 24–Jan 1:</b> Christmas and New Year</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Pricing playbook</h4>
+      <ul class="dot small">
+        <li><b>Peak dates:</b> raise rates and ask for a larger advance; set a minimum 2-night stay.</li>
+        <li><b>Quiet months:</b> "Stay 3, pay 2" or a free dinner on weekdays.</li>
+        <li><b>Early bird:</b> a small discount for booking 30+ days ahead.</li>
+        <li><b>Long stays:</b> weekly and monthly rates.</li>
+        <li><b>Last minute:</b> small same-day discounts on booking sites rather than empty rooms.</li>
+        <li><b>Corporate:</b> fixed yearly rates for regular clients.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout small" style="margin-top:4mm"><b>Plan 6–8 weeks ahead:</b> start promoting each festival offer on Instagram, WhatsApp and Google about two months before the dates.</div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>15</span></div>
+</section>
+
+<!-- 16. 90 DAYS -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">14 · Action</div>
+  <h2>The 90-day action plan</h2>
+  <p class="lead">Tick off one week at a time. By day 90 the basics will run on their own.</p>
+  <div class="grid3" style="gap:4mm">
+    <div class="card">
+      <span class="tag">Month 1 · Foundation</span>
+      <table class="check small">
+        <tr><td><span class="box"></span></td><td><b>Wk 1</b> Claim Google profile, add photos and description</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 1</b> Set up WhatsApp Business: catalog, quick replies, labels</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 2</b> Print QR review cards for all rooms</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 2</b> Send missing details to complete the website</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 3</b> List on Booking.com and MakeMyTrip</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 3</b> Start a booking register (Google Sheet)</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 4</b> Create Instagram; post first 4 Reels</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 4</b> Message 20 past guests for reviews</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <span class="tag">Month 2 · Momentum</span>
+      <table class="check small">
+        <tr><td><span class="box"></span></td><td><b>Wk 5</b> Add Airbnb and Agoda listings</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 5</b> Launch the book-direct perk</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 6</b> Visit 10 tour operators and agents</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 6</b> Email the corporate page to 30 offices</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 7</b> Host 2–3 creator stays</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 7</b> Start the heritage evening on the lawn</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 8</b> 16 Reels posted in total</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 8</b> 25+ Google reviews</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <span class="tag">Month 3 · Scale</span>
+      <table class="check small">
+        <tr><td><span class="box"></span></td><td><b>Wk 9</b> Launch 3 packages on all channels</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 9</b> Set up a channel manager</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 10</b> First offer to past-guest WhatsApp list</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 10</b> Contact wedding planners and caterers</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 11</b> Plan the next festival campaign</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 11</b> Add a guide page to the website</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 12</b> Review the scorecard; pick the top 2 channels</td></tr>
+        <tr><td><span class="box"></span></td><td><b>Wk 12</b> 50+ Google reviews 🎉</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="callout" style="margin-top:5mm">
+    <b>Every day (15 minutes):</b> reply to all WhatsApp chats · send review requests to guests who checked out · post one Story.<br>
+    <b>Every week (1 hour):</b> 4 Reels · 1 Google post · reply to reviews · update the booking register.<br>
+    <b>Every month (1 hour):</b> fill in the scorecard · plan next month's offer.
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>16</span></div>
+</section>
+
+<!-- 17. SCORECARD -->
+<section class="page">
+  <div class="gamosa"></div>
+  <div class="kicker">15 · Measure</div>
+  <h2>Monthly scorecard &amp; budget</h2>
+  <p class="lead">What gets measured gets better. Fill this in on the 1st of every month. It takes about 30 minutes.</p>
+  <table style="margin-bottom:5mm">
+    <tr><th style="width:36%">Measure</th><th>How to find it</th><th style="width:12%">Target</th><th style="width:9%">M1</th><th style="width:9%">M2</th><th style="width:9%">M3</th></tr>
+    <tr><td><b>Occupancy</b> (% of room nights sold)</td><td>Booking register</td><td>Set</td><td></td><td></td><td></td></tr>
+    <tr><td><b>Average room rate</b> (₹)</td><td>Revenue ÷ room nights</td><td>Set</td><td></td><td></td><td></td></tr>
+    <tr><td><b>Enquiries</b> (WhatsApp, calls, forms)</td><td>WhatsApp labels, call log</td><td>Set</td><td></td><td></td><td></td></tr>
+    <tr><td><b>Enquiries → bookings</b> (%)</td><td>Bookings ÷ enquiries</td><td>40%+</td><td></td><td></td><td></td></tr>
+    <tr><td><b>Direct bookings</b> (%)</td><td>Direct ÷ all bookings</td><td>40%+</td><td></td><td></td><td></td></tr>
+    <tr><td><b>Google reviews</b> (count · rating)</td><td>Google Business Profile</td><td>50 · 4.6+</td><td></td><td></td><td></td></tr>
+    <tr><td><b>Google profile views &amp; calls</b></td><td>Profile "Performance"</td><td>Growing</td><td></td><td></td><td></td></tr>
+    <tr><td><b>Website visitors &amp; WhatsApp clicks</b></td><td>Google Analytics</td><td>Growing</td><td></td><td></td><td></td></tr>
+    <tr><td><b>Instagram followers · Reel views</b></td><td>Instagram insights</td><td>Growing</td><td></td><td></td><td></td></tr>
+    <tr><td><b>Repeat / referred guests</b></td><td>Ask "How did you hear about us?"</td><td>Growing</td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="grid2">
+    <div class="card">
+      <h4>A lean starting budget</h4>
+      <p class="small">Most of this plan is free and needs time rather than money.</p>
+      <table class="small">
+        <tr><td>Google profile, WhatsApp Business, Instagram</td><td><b>Free</b></td></tr>
+        <tr><td>QR room cards and visiting cards</td><td>Small, one-time</td></tr>
+        <tr><td>Booking-site commissions</td><td>Only when booked</td></tr>
+        <tr><td>Creator stays</td><td>Cost of the room and meals</td></tr>
+        <tr><td>Channel manager</td><td>Monthly fee (compare plans)</td></tr>
+        <tr><td>Boosting top Reels (optional)</td><td>Start small, test</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h4>Who does what</h4>
+      <table class="small">
+        <tr><td><b>Owner / host</b></td><td>Reviews, partners, pricing, the story</td></tr>
+        <tr><td><b>Front desk</b></td><td>WhatsApp replies, booking register, review requests</td></tr>
+        <tr><td><b>Social helper</b> (family member or freelancer)</td><td>Reels, Stories, Google posts</td></tr>
+        <tr><td><b>Web partner</b></td><td>Website updates, analytics, guide pages</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="run"><span>Gauri Niwas Heritage · Growth Plan 2027</span><span>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</span><span>17</span></div>
+</section>
+
+<!-- 18. BACK -->
+<section class="page cover">
+  <div class="bg" style="background-image:url(img/facade-garden-night.jpg)"></div><div class="shade" style="background:rgba(26,5,5,.82)"></div>
+  <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 25mm">
+    <img src="img/logo.png" alt="Gauri Niwas Heritage" style="width:95mm;margin-bottom:12mm">
+    <h1 style="font-size:30pt;margin:0 0 5mm">Stay where old Guwahati still lives</h1>
+    <p style="font-size:11pt;margin:0 auto 10mm;color:#eadbc0">Ward Street, Uzan Bazar, Guwahati, Assam 781001</p>
+    <div style="font-size:10.5pt;line-height:1.9;color:#f5e6c8">
+      WhatsApp: +91 78968 29962<br>
+      Phone: +91 99541 97410 · +91 99546 55661 · +91 361 324 8756<br>
+      gauriniwasheritage@gmail.com · www.gauriniwasheritage.com
+    </div>
+    <div style="position:absolute;bottom:12mm;font-size:8pt;line-height:1.8;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-light)">Growth plan prepared by Flugelsoft Labs · www.flugelsoft.com<br>© 2026 Flugelsoft Labs · WhatsApp +91-9864011106</div>
+  </div>
+</section>
+
+</body>
+</html>
